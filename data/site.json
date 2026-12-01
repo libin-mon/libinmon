@@ -1,0 +1,75 @@
+{
+ "v": 1,
+ "rev": 1796156866301,
+ "site": {
+  "name": "LIBIN's Elephant ",
+  "owner": "Libin",
+  "role": "Technical Support Engineer",
+  "city": "Trivandrum",
+  "tagline": "The good stuff is below the surface. Scroll to dive.",
+  "intro": "A dreamer at heart, driven by curiosity, creating memories that last a lifetime.",
+  "photo": "photos/profile-20261202-014046-4dj8.jpg",
+  "tags": [
+   "Bikes",
+   "Mountains",
+   "Ocean"
+  ]
+ },
+ "home": {
+  "hobby": "",
+  "hobbyText": "",
+  "topics": ""
+ },
+ "contact": {
+  "email": "libin.mon@outlook.com",
+  "links": [
+   {
+    "label": "Instagram",
+    "url": "www.instagram.com/1ibinmon"
+   }
+  ]
+ },
+ "about": {
+  "story": "",
+  "story2": "",
+  "work": "",
+  "workSkills": [],
+  "log": [],
+  "whyBikes": "",
+  "whyMountains": "",
+  "whyOcean": ""
+ },
+ "rides": {
+  "line": "",
+  "bike": {
+   "name": "",
+   "about": "",
+   "engine": "",
+   "year": "",
+   "odo": "",
+   "photo": ""
+  },
+  "list": [
+   {
+    "name": "Kalimala",
+    "line": "Awesome",
+    "distance": "54",
+    "time": "1.30 Hrs",
+    "season": "October",
+    "story": "Just a good memory with friends ",
+    "photo": "photos/ride-20261202-012047-o5ik.jpg"
+   }
+  ],
+  "dreams": []
+ },
+ "gallery": {
+  "line": "",
+  "photos": [
+   {
+    "img": "photos/gallery-20261202-011454-q847.jpg",
+    "caption": "Logo",
+    "cat": "bikes"
+   }
+  ]
+ }
+}
